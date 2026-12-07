@@ -1,10 +1,6 @@
 name: Refresh contribution snake
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/snake.yml', 'gitascii.json']
-  schedule:
-    - cron: '17 */6 * * *'
+  workflow_call:
   workflow_dispatch:
 
 permissions: {}
@@ -23,8 +19,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=%23406500
-            dist/snake-dark.svg?palette=github-dark&color_snake=%23c5ff4a&color_dots=%23121713,%23273a26,%23425b35,%23628447,%23a0c87c
+            dist/github-contribution-grid-snake.svg?color_snake=%23007d84
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300ffff&color_dots=%23121713,%23273a26,%23425b35,%23628447,%23a0c87c
       - name: Publish the generated images
         uses: crazy-max/ghaction-github-pages@v4
         with:

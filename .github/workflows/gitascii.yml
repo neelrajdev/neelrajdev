@@ -2,9 +2,9 @@ name: Refresh GitAscii profile
 on:
   push:
     branches: [main]
-    paths: [gitascii.json, .github/workflows/gitascii.yml]
+    paths: [gitascii.json, .github/workflows/gitascii.yml, .github/workflows/snake.yml, README.md]
   schedule:
-    - cron: '12 11 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,7 +12,10 @@ concurrency:
   group: gitascii-publication
   cancel-in-progress: false
 jobs:
+  snake:
+    uses: ./.github/workflows/snake.yml
   publish:
+    needs: snake
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
