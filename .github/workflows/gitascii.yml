@@ -1,0 +1,39 @@
+name: Refresh GitAscii profile
+on:
+  push:
+    branches: [main]
+    paths: [gitascii.json, .github/workflows/gitascii.yml]
+  schedule:
+    - cron: '12 11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gitascii-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync profile configuration to the render branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp gitascii.json "$RUNNER_TEMP/profile.json"
+          if git ls-remote --exit-code origin refs/heads/gitascii; then
+            git fetch origin refs/heads/gitascii
+            git switch -c gitascii FETCH_HEAD
+          else
+            git switch -c gitascii
+          fi
+          cp "$RUNNER_TEMP/profile.json" gitascii.json
+          git add gitascii.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Sync profile layout"; fi
+          git push origin HEAD:refs/heads/gitascii
+      - name: Render profile with GitAscii
+        uses: Igorcbraz/GitAscii/action@18476f2d794c5ea32276a866115c5a4b783189b8
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}

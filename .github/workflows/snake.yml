@@ -2,7 +2,7 @@ name: Refresh contribution snake
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/snake.yml']
+    paths: ['.github/workflows/snake.yml', 'gitascii.json']
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:

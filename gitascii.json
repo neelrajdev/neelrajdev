@@ -1,0 +1,577 @@
+{
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1796662245841_0"
+    },
+    {
+      "widgetId": "ascii-art",
+      "name": "Ascii-art Widget",
+      "position": {
+        "x": 0,
+        "y": 106
+      },
+      "size": {
+        "width": 280,
+        "height": 280
+      },
+      "config": {
+        "detail": "medium",
+        "cols": 150,
+        "charset": "dense",
+        "edgeEnhance": true,
+        "lockAspectRatio": true,
+        "rows": 75,
+        "asciiText": [
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                @@@@@@%%%%                              %#######**                    ######*******@@@@@@@%%%%%%%#######******                        ",
+          "                @@@@@%%%%%                              #######***                    #####*******@@@@@@@%%%%%%%#######*******                        ",
+          "                @@@@%%%%%%                              ######****                    ####*******@@@@@@@%%%%%%%#######*******@                        ",
+          "                @@@%%%%%%%                              #####*****                    ###*******@@@@@@@%%%%%%%#######*******@@                        ",
+          "                @@%%%%%%%#                              ####******                    ##*******@@@@@@@%%%%%%%#######*******@@@                        ",
+          "                @%%%%%%%##                              ###*******                    #*******@@@@@@@%%%%%%%#######*******@@@@                        ",
+          "                %%%%%%%###                              ##*******@                    *******@@@@@@@%%%%%%%#######*******@@@@@                        ",
+          "                %%%%%%#######*******                    #*******@@                    ******@@@@                              @%%%%%%%##              ",
+          "                %%%%%#######*******@                    *******@@@                    *****@@@@@                              %%%%%%%###              ",
+          "                %%%%#######*******@@                    ******@@@@                    ****@@@@@@                              %%%%%%####              ",
+          "                %%%#######*******@@@                    *****@@@@@                    ***@@@@@@@                              %%%%%#####              ",
+          "                %%#######*******@@@@                    ****@@@@@@                    **@@@@@@@%                              %%%%######              ",
+          "                %#######*******@@@@@                    ***@@@@@@@                    *@@@@@@@%%                              %%%#######              ",
+          "                #######*******@@@@@@                    **@@@@@@@%                    @@@@@@@%%%                              %%#######*              ",
+          "                ######****          %%%%%%%###          *@@@@@@@%%                    @@@@@@%%%%                              %#######**              ",
+          "                #####*****          %%%%%%####          @@@@@@@%%%                    @@@@@%%%%%                              #######***              ",
+          "                ####******          %%%%%#####          @@@@@@%%%%                    @@@@%%%%%%                              ######****              ",
+          "                ###*******          %%%%######          @@@@@%%%%%                    @@@%%%%%%%                              #####*****              ",
+          "                ##*******@          %%%#######          @@@@%%%%%%                    @@%%%%%%%#                              ####******              ",
+          "                #*******@@          %%#######*          @@@%%%%%%%                    @%%%%%%%##                              ###*******              ",
+          "                *******@@@          %#######**          @@%%%%%%%#                    %%%%%%%###                              ##*******@              ",
+          "                ******@@@@                    ****@@@@@@@%%%%%%%##                    %%%%%%#######*******@@@@@@@%%%%%%%######                        ",
+          "                *****@@@@@                    ***@@@@@@@%%%%%%%###                    %%%%%#######*******@@@@@@@%%%%%%%#######                        ",
+          "                ****@@@@@@                    **@@@@@@@%%%%%%%####                    %%%%#######*******@@@@@@@%%%%%%%#######*                        ",
+          "                ***@@@@@@@                    *@@@@@@@%%%%%%%#####                    %%%#######*******@@@@@@@%%%%%%%#######**                        ",
+          "                **@@@@@@@%                    @@@@@@@%%%%%%%######                    %%#######*******@@@@@@@%%%%%%%#######***                        ",
+          "                *@@@@@@@%%                    @@@@@@%%%%%%%#######                    %#######*******@@@@@@@%%%%%%%#######****                        ",
+          "                @@@@@@@%%%                    @@@@@%%%%%%%#######*                    #######*******@@@@@@@%%%%%%%#######*****                        ",
+          "                @@@@@@%%%%                              %#######**                    ######****          %%%%%%%###                                  ",
+          "                @@@@@%%%%%                              #######***                    #####*****          %%%%%%####                                  ",
+          "                @@@@%%%%%%                              ######****                    ####******          %%%%%#####                                  ",
+          "                @@@%%%%%%%                              #####*****                    ###*******          %%%%######                                  ",
+          "                @@%%%%%%%#                              ####******                    ##*******@          %%%#######                                  ",
+          "                @%%%%%%%##                              ###*******                    #*******@@          %%#######*                                  ",
+          "                %%%%%%%###                              ##*******@                    *******@@@          %#######**                                  ",
+          "                %%%%%%####                              #*******@@                    ******@@@@                    ****@@@@@@                        ",
+          "                %%%%%#####                              *******@@@                    *****@@@@@                    ***@@@@@@@                        ",
+          "                %%%%######                              ******@@@@                    ****@@@@@@                    **@@@@@@@%                        ",
+          "                %%%#######                              *****@@@@@                    ***@@@@@@@                    *@@@@@@@%%                        ",
+          "                %%#######*                              ****@@@@@@                    **@@@@@@@%                    @@@@@@@%%%                        ",
+          "                %#######**                              ***@@@@@@@                    *@@@@@@@%%                    @@@@@@%%%%                        ",
+          "                #######***                              **@@@@@@@%                    @@@@@@@%%%                    @@@@@%%%%%                        ",
+          "                ######****                              *@@@@@@@%%                    @@@@@@%%%%                              %#######**              ",
+          "                #####*****                              @@@@@@@%%%                    @@@@@%%%%%                              #######***              ",
+          "                ####******                              @@@@@@%%%%                    @@@@%%%%%%                              ######****              ",
+          "                ###*******                              @@@@@%%%%%                    @@@%%%%%%%                              #####*****              ",
+          "                ##*******@                              @@@@%%%%%%                    @@%%%%%%%#                              ####******              ",
+          "                #*******@@                              @@@%%%%%%%                    @%%%%%%%##                              ###*******              ",
+          "                *******@@@                              @@%%%%%%%#                    %%%%%%%###                              ##*******@              ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      ",
+          "                                                                                                                                                      "
+        ],
+        "animationType": "typewriter",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1796662245841_1"
+    },
+    {
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 296,
+        "y": 106
+      },
+      "size": {
+        "width": 504,
+        "height": 280
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1796662245841_2"
+    },
+    {
+      "widgetId": "languages",
+      "name": "Languages Widget",
+      "position": {
+        "x": 0,
+        "y": 402
+      },
+      "size": {
+        "width": 536,
+        "height": 160
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1796662245841_3"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 544,
+        "y": 402
+      },
+      "size": {
+        "width": 240,
+        "height": 160
+      },
+      "config": {
+        "selectedTechs": [
+          "py",
+          "js",
+          "html",
+          "css",
+          "go",
+          "cpp",
+          "git",
+          "linux"
+        ],
+        "theme": "dark",
+        "perLine": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1796662245841_5"
+    },
+    {
+      "instanceId": "widget_42e92820-2b3e-4d3b-a3f1-c2dcba87540e",
+      "widgetId": "gitfut-card",
+      "name": "Gitfut-card Widget",
+      "position": {
+        "x": 40,
+        "y": 594
+      },
+      "size": {
+        "width": 300,
+        "height": 420
+      },
+      "config": {
+        "transparentBackground": true,
+        "hideBorder": true,
+        "hideDecorations": true,
+        "showTitle": false,
+        "enableHolo": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_1705cfa4-8661-4798-a1e0-5e9f0fdfd226",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 440,
+        "y": 594
+      },
+      "size": {
+        "width": 300,
+        "height": 418
+      },
+      "config": {
+        "searchQuery": "Charizard",
+        "searchCards": [
+          {
+            "id": "pl4-1",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/pl/pl4/1/low.png"
+          },
+          {
+            "id": "gym2-2",
+            "name": "Blaine's Charizard",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/2/low.png"
+          },
+          {
+            "id": "dp3-3",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/dp/dp3/3/low.png"
+          },
+          {
+            "id": "lc-3",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/lc/lc/3/low.png"
+          },
+          {
+            "id": "base5-4",
+            "name": "Dark Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base5/4/low.png"
+          },
+          {
+            "id": "base1-4",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base1/4/low.png"
+          },
+          {
+            "id": "base4-4",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base4/4/low.png"
+          },
+          {
+            "id": "ex14-4",
+            "name": "Charizard δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex14/4/low.png"
+          },
+          {
+            "id": "det1-5",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/sm/det1/5/low.png"
+          },
+          {
+            "id": "ecard1-6",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/6/low.png"
+          },
+          {
+            "id": "ex16-6",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/ex/ex16/6/low.png"
+          },
+          {
+            "id": "sv03.5-006",
+            "name": "Charizard ex",
+            "image": "https://assets.tcgdex.net/en/sv/sv03.5/006/low.png"
+          },
+          {
+            "id": "sm115-9",
+            "name": "Charizard GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/9/low.png"
+          },
+          {
+            "id": "A2b-010",
+            "name": "Charizard ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A2b/010/low.png"
+          },
+          {
+            "id": "swsh10.5-010",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/010/low.png"
+          },
+          {
+            "id": "swsh10.5-011",
+            "name": "Radiant Charizard",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/011/low.png"
+          },
+          {
+            "id": "g1-11",
+            "name": "Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/g1/11/low.png"
+          },
+          {
+            "id": "xy2-11",
+            "name": "Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy2/11/low.png"
+          },
+          {
+            "id": "xy12-11",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/xy/xy12/11/low.png"
+          },
+          {
+            "id": "g1-12",
+            "name": "M Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/g1/12/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/xy/g1/12/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/xy/g1/12/low.png"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_ab599b8d-6a31-4002-b308-607f8bc09ade",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 0,
+        "y": 1030
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "customText": "NEEL RAJ",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          "█   █  █████  █████  █          ████    ███     ███",
+          "██  █  █      █      █          █   █  █   █      █",
+          "█ █ █  █      █      █          █   █  █   █      █",
+          "█  ██  ████   ████   █          ████   █████      █",
+          "█   █  █      █      █          █ █    █   █      █",
+          "█   █  █      █      █          █  █   █   █  █   █",
+          "█   █  █████  █████  █████      █   █  █   █   ███ "
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_b89e0972-abb7-48fe-9c3e-85d0c8128a16",
+      "widgetId": "premium-ascii-profile-card",
+      "name": "Premium-ascii-profile-card Widget",
+      "position": {
+        "x": 0,
+        "y": 1166
+      },
+      "size": {
+        "width": 800,
+        "height": 800
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#3fb950",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_4aac972a-ce75-4b29-8d4b-4cea6ea8eeda",
+      "widgetId": "premium-ascii-dev-score",
+      "name": "Premium-ascii-dev-score Widget",
+      "position": {
+        "x": 0,
+        "y": 1982
+      },
+      "size": {
+        "width": 800,
+        "height": 800
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#3fb950",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_3bed5486-28fc-4a87-82f2-9baee98d465b",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 0,
+        "y": 2798
+      },
+      "size": {
+        "width": 780,
+        "height": 240
+      },
+      "config": {
+        "accentColor": "#ffa657",
+        "paletteIndex": 3,
+        "palette": [
+          "#161b22",
+          "#450a0a",
+          "#7f1d1d",
+          "#b91c1c",
+          "#ef4444",
+          "#f87171"
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_f28a5c8d-0896-4f65-aadf-f5be12722909",
+      "widgetId": "godprofile-terminal",
+      "name": "Godprofile-terminal Widget",
+      "position": {
+        "x": 0,
+        "y": 3054
+      },
+      "size": {
+        "width": 784,
+        "height": 336
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_fa73cc45-51e8-4c18-b266-1740c84aeff8",
+      "widgetId": "godprofile-marquee",
+      "name": "Godprofile-marquee Widget",
+      "position": {
+        "x": 0,
+        "y": 3706
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 13
+    },
+    {
+      "instanceId": "widget_387d7568-75be-4280-ad34-0a4ce5a0980d",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 3438
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {
+        "card1Text": "SaaSFlow",
+        "card2Text": "gitstory",
+        "animationType": "zoom-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 14
+    },
+    {
+      "instanceId": "widget_c780e2b2-b249-4629-9d0c-5792a458603e",
+      "widgetId": "profile-trophy",
+      "name": "Profile-trophy Widget",
+      "position": {
+        "x": 0,
+        "y": 3842
+      },
+      "size": {
+        "width": 800,
+        "height": 200
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 15
+    },
+    {
+      "instanceId": "widget_ceed804c-d721-4e1c-895d-577671727dd6",
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 224.5,
+        "y": 1960
+      },
+      "size": {
+        "width": 331,
+        "height": 168
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 16
+    },
+    {
+      "instanceId": "widget_34ca237f-0c85-4d4f-ab7f-fa83f7dca3a6",
+      "widgetId": "social-media",
+      "name": "Social-media Widget",
+      "position": {
+        "x": 0,
+        "y": 4058
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "selectedSocials": [
+          "github"
+        ],
+        "socialUrls": {
+          "github": "https://github.com/neelrajdev"
+        }
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 17
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native",
+    "transparentBackground": false
+  },
+  "templateId": "terminal"
+}
